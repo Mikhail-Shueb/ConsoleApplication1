@@ -369,3 +369,9 @@ FodyWeavers.xsd
 !libraries/**
 libraries/**/*.exe
 
+# Submission packages / temporary export folders
+A3_Entrega/
+A3_Entrega.zip
+A3_g05.zip
+
+
